@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🐍 Snake Game</h1>
+        <div class="score-board">
+            <div class="score-item">
+                <p>Score: <span id="score">0</span></p>
+            </div>
+            <div class="score-item">
+                <p>Length: <span id="length">1</span></p>
+            </div>
+            <div class="score-item">
+                <p>High Score: <span id="highScore">0</span></p>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+        <div class="controls">
+            <p>Use Arrow Keys or Direction Buttons to move the snake</p>
+            <div class="direction-buttons">
+                <button id="upBtn" class="direction-btn">⬆️ UP</button>
+                <div class="horizontal-buttons">
+                    <button id="leftBtn" class="direction-btn">⬅️ LEFT</button>
+                    <button id="downBtn" class="direction-btn">⬇️ DOWN</button>
+                    <button id="rightBtn" class="direction-btn">➡️ RIGHT</button>
+                </div>
+            </div>
+            <div class="game-buttons">
+                <button id="startBtn" class="btn">Start Game</button>
+                <button id="pauseBtn" class="btn">Pause</button>
+                <button id="resetBtn" class="btn">Reset</button>
+            </div>
+        </div>
+        <div id="gameOverMessage" class="game-over-message"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
